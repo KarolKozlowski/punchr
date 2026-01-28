@@ -18,7 +18,7 @@ libp2p = { version = "0.50.0", git = "https://github.com/elenaf9/rust-libp2p", r
 log = "0.4"
 prost = "0.11.2"
 rand = "0.8.5"
-tokio = { version = "1.0", features = [ "rt-multi-thread", "time", "fs", "macros", "net",] }
+tokio = { version = "1.25", features = [ "rt-multi-thread", "time", "fs", "macros", "net",] }
 tonic = { version = "0.8.2", features = ["tls"] }
 
 [build-dependencies]
