@@ -17,7 +17,7 @@ geoip2 = "^4.6.0"
 SQLAlchemy = "^1.4.41"
 
 [tool.poetry.group.dev.dependencies]
-black = "^22.8.0"
+black = "^24.3.0"
 jupyter = "^1.0.0"
 
 [build-system]
